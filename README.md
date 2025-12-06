@@ -28,7 +28,7 @@ Streamlit – Builds an intuitive and interactive web interface for users.
 Step 1: Clone the Repository
 
 First, open your terminal and clone this repository:
-git clone https://github.com/Shyam-45/News-Insights-Analyzer.git
+git clone https://github.com/bestcoder22/News-Insights-Analyzer
 
 Then, navigate to the project folder:
 cd News-Insights-Analyzer
